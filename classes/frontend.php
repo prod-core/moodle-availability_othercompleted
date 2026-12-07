@@ -69,9 +69,9 @@ class frontend extends \core_availability\frontend {
                 }
             }
             $this->cachekey = $cachekey;
-            $this->cacheinitparams = array($datcms);
+            $this->cacheparams = array($datcms);
         }
-        return $this->cacheinitparams;
+        return $this->cacheparams;
     }
 
     protected function allow_add($course, \cm_info $cm = null,
